@@ -1,0 +1,6 @@
+{
+  "name": "Lumengram",
+  "description": "A responsive full-stack photo and story sharing web application with persistent feeds, interactive stories, reels, direct messages, and creator profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
